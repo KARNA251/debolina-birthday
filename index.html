@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Debolina✨</title>
+<style>
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+  color:#7a1f2b;
+  overflow-x:hidden;
+}main{display:none;padding:30px;}
+
+h1,h2{text-align:center;}
+
+/* overlay */ #startOverlay{ position:fixed; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; z-index:9999; background:linear-gradient(135deg,#ffdde1,#ee9ca7); text-align:center; } #startBtn{ margin-top:20px; padding:14px 32px; border:none; border-radius:30px; background:#ff4d6d; color:white; font-size:1.2rem; cursor:pointer; transition:transform 0.2s; } #startBtn:hover{transform:scale(1.05);}
+
+/* cards */ .card{ background:rgba(255,255,255,0.85); border-radius:22px; padding:28px; margin:30px auto; max-width:720px; box-shadow:0 12px 30px rgba(0,0,0,0.1); line-height:1.8; opacity:0; transform:translateY(30px); animation:fadeUp 0.8s forwards; } .card:nth-child(1){animation-delay:0.2s;} .card:nth-child(2){animation-delay:0.5s;} .card:nth-child(3){animation-delay:0.8s;} .card:nth-child(4){animation-delay:1.1s;} @keyframes fadeUp{ to{opacity:1; transform:translateY(0);} }
+
+/* photo gallery */ .photo-gallery{ display: grid !important; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 40px auto; max-width: 780px; }
+
+.photo-gallery img{ width: 100%; height: 220px; object-fit: cover; border-radius: 18px; display: block; box-shadow: 0 8px 24px rgba(0,0,0,0.1), 0 0 18px rgba(255, 77, 109, 0.35); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+
+.photo-gallery img:hover{ transform: scale(1.05); box-shadow: 0 12px 30px rgba(0,0,0,0.15), 0 0 26px rgba(255, 77, 109, 0.55); }
+
+@media (max-width: 700px){ .photo-gallery{ grid-template-columns: repeat(2, 1fr); } } @media (max-width: 480px){ .photo-gallery{ grid-template-columns: 1fr; } }
+
+@media (max-width:700px){ .photo-gallery{grid-template-columns:repeat(2,1fr);} } @media (max-width:480px){ .photo-gallery{grid-template-columns:1fr;} } .photo-gallery img{ width:220px; height:220px; object-fit:cover; border-radius:18px; box-shadow:0 8px 24px rgba(0,0,0,0.1); transition:transform 0.3s; } .photo-gallery img:hover{transform:scale(1.05);}
+
+/* falling hearts */ .falling{position:fixed;top:-20px;pointer-events:none;animation:fall linear forwards;} @keyframes fall{to{transform:translateY(110vh) rotate(360deg); opacity:0;}}
+
+/* footer */ footer{text-align:center;margin:60px 0 30px;} .secret-btn{ padding:12px 24px; border:none;border-radius:25px; background:#ff4d6d;color:white; font-size:1rem; animation:pulse 1.8s infinite; cursor:pointer; } @keyframes pulse{ 0%{box-shadow:0 0 0 0 rgba(255,77,109,.4);} 70%{box-shadow:0 0 0 14px rgba(255,77,109,0);} 100%{box-shadow:0 0 0 0 rgba(255,77,109,0);} }
+
+/* modal */ .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);align-items:center;justify-content:center;z-index:9999;} .modal-box{ background:white;padding:28px;border-radius:22px; max-width:340px;text-align:center;color:#333; } .modal-box button{margin-top:16px;padding:10px 22px;border:none;border-radius:22px;background:#ff4d6d;color:white;cursor:pointer;} </style>
+
+</head>
+<body><div id="startOverlay">
+  <h1>DAAAB🤗</h1>
+  <p>I made something only for you</p>
+  <button id="startBtn">Begin✨</button>
+<img 
+  src="intropic.png" 
+  alt="For Debolina"
+  style="
+    margin-top: 25px;
+    width: 180px;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  "
+>
+</div><main id="mainContent">
+  <h1>Happy 23rd Birthday 🎂</h1>  
+    <div class="card">
+    <h2>🎁 A Small Message</h2>
+    <p>
+      Somewhere between conversations and silences, you became unforgettable.
+      Caring for you taught me patience, warmth, and a beauty of a deep feeling which words cannot explain.
+    </p>
+  </div>  <div class="card">
+    <h2>🥰 A Few Things I Admire</h2>
+    <p>
+      The way you care quietly.
+      Your calm presence, your gentle kindness, and the strength you don’t even realize you have.
+      You make people feel truly understood, and that is rare. And the immense talents which you keep alive in you.
+    </p>
+  </div>  <div class="card">
+    <h2>🤍 True Sentiment</h2>
+    <p>
+      This page isn’t about glorifying you.
+      It’s a small reflection of how much you matter.
+      Wishing that life treats you kindly, today and always.
+    </p>
+  </div>  <!-- Photo gallery placeholder -->  <div class="photo-gallery">
+    <img src="pic1.jpg" alt="Debolina">
+  <img src="pic2.jpg" alt="Debolina">
+  <img src="pic3.jpg" alt="Debolina">
+  <img src="pic4.jpeg" alt="Debolina">
+  <img src="pic5.jpg" alt="Debolina">
+  <img src="pic6.jpg" alt="Debolina">
+  <img src="pic7.jpg" alt="Debolina">
+  <img src="pic8.jpg" alt="Debolina">
+  <img src="pic9.jpg" alt="Debolina">
+  </div>  <footer>
+    <button class="secret-btn" id="poemBtn">Next✨</button>
+    <p style="margin-top:10px; opacity:.7"
+    > I have written something for you😊</p>
+    <p style="margin-top:30px">Made with 💖 by Sayan</p>
+  </footer>
+</main><!-- Poem Page --><main id="poemPage" style="display:none;">
+  <h1>তোমার জন্য❣️</h1> <div class="card">
+    <p style="font-size:1.15rem; line-height:2;">
+      আজ জন্মদিন তোমার, আজিকার এই লগ্নে,<br>
+      নরম আলো নেমে এসে থামে তোমার অঙ্গে।<br>
+      দিনের শেষে সন্ধ্যাতারা যেমন করে হাসে,<br>
+      তেমনি তুমি থাকো মিশে জীবনেরই পাশে।<br><br>তুমি এলে কথা গুলো পায় নতুন ভাষা,<br>
+  নীরবতার বুক জুড়ে জাগে অচেনা আশা।<br>
+  অল্প বলা, কম চাওয়া—সেই তোমার রীতি,<br>
+  তাতেই যেন পূর্ণ হয়ে ওঠে সমস্ত প্রীতি।<br><br>
+
+  পথ চলাতে ধীরে ধীরে যে আলো জ্বেলে যাও,<br>
+  ক্লান্ত মনের আঁধার ঘরে শান্ত ছায়া পাও।<br>
+  তুমি আছো বলেই বুঝি সহজ হয় দিন,<br>
+  অনাবিল এক ভালোবাসা ছুয়ে যায় প্রতিদিন।<br><br>
+
+  জন্মদিন মানে তো নয় কেবল বছর যোগ,<br>
+  জন্মদিন মানে—জীবনে নতুন এক সংযোগ।<br>
+  এই পৃথিবী ধন্য হলো আজ তোমায় পেয়ে,<br>
+  থাকো তুমি নিজের মতো, শান্তিতে ঘেয়ে।<br><br>
+
+  ভালো থেকো, দেবলীনা—এই আমার গান,<br>
+  আজ নয় শুধু, প্রতিটি দিন, প্রতিটি প্রাণ।
+</p>
+  </div>
+
+  </div>  <footer>
+    <button class="secret-btn" id="secretBtn">A tiny secret✨</button>
+    <p style="margin-top:10px; opacity:.7">Tap Me🤍</p>
+    <p style="margin-top:30px">Made with 💖 by Sayan</p>
+  </footer>
+</main><div class="modal" id="modal">
+  <div class="modal-box">
+    <h3>Just Between Us 🤍</h3>
+    <p>If this page made you smile even a little, it did its job. Always remember no matter what happens I'm always there with you like your shadow.
+       Thank you for being you my favourite soul💝.</p>
+    <button id="closeModal">Close</button>
+  </div>
+</div><script>
+// Begin button
+document.getElementById('startBtn').onclick = () => {
+  document.getElementById('startOverlay').style.display = 'none';
+  document.getElementById('mainContent').style.display = 'block';
+};
+
+// Falling hearts
+const symbols = ['❣️','🌸','🧿','🌻'];
+setInterval(()=>{
+  const d = document.createElement('div');
+  d.className = 'falling';
+  d.textContent = symbols[Math.floor(Math.random()*symbols.length)];
+  d.style.left = Math.random()*100 + 'vw';
+  d.style.fontSize = 16 + Math.random()*22 + 'px';
+  d.style.animationDuration = 5 + Math.random()*5 + 's';
+  document.body.appendChild(d);
+  setTimeout(()=>d.remove(),10000);
+},350);
+
+// Poem navigation
+const poemBtn = document.getElementById('poemBtn');
+if(poemBtn){
+  poemBtn.onclick = ()=>{
+    document.getElementById('mainContent').style.display='none';
+    document.getElementById('poemPage').style.display='block';
+    window.scrollTo(0,0);
+  }
+}
+
+// Secret modal
+const modal = document.getElementById('modal');
+document.getElementById('secretBtn').onclick = ()=> modal.style.display='flex';
+document.getElementById('closeModal').onclick = ()=> modal.style.display='none';
+</script></body>
+</html>
